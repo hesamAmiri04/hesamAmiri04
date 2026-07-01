@@ -6,8 +6,8 @@ Telecom Engineer & Systems Programmer &nbsp;|&nbsp; MSc Telecommunications Engin
 
 <p align="center">
   <a href="https://hesamamiri.info"><img src="https://img.shields.io/badge/Portfolio-hesamamiri.info-000000?style=flat-square" /></a>
-  <a href="mailto:youremail@example.com"><img src="https://img.shields.io/badge/Email-Contact-blue?style=flat-square" /></a>
-  <a href="https://linkedin.com/in/your-linkedin"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:hesam.amiri@studio.unibo.it"><img src="https://img.shields.io/badge/Email-Contact-blue?style=flat-square" /></a>
+  <a href="https://www.linkedin.com/in/hesamamirii/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
 </p>
 
 ---
